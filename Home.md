@@ -3,5 +3,5 @@
 This system contains four part 
 1. EID system
 2. Academic application
-3. Voting application
+3. [[Voting application]]
 4. fake news application
