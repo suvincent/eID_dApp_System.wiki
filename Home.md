@@ -8,7 +8,9 @@
 
 ## installation
 1. install Metamask and create a account first!
+https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn
 2. install IPFS desktop
+https://docs.ipfs.io/install/ipfs-desktop/#windows
 3. clone the repo and run !
 ```
 git clone https://github.com/suvincent/eID_dApp_System.git
