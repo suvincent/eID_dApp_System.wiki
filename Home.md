@@ -7,3 +7,10 @@
 4. [[fake news application]]
 
 ## installation
+1. install Metamask and create a account first!
+2. install IPFS desktop
+3. clone the repo and run !
+```
+git clone https://github.com/suvincent/eID_dApp_System.git
+npm run dev
+```
