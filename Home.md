@@ -10,6 +10,7 @@
 1. install Metamask and create a account first!
 https://chrome.google.com/webstore/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn
 2. install IPFS desktop
+
 [https://docs.ipfs.io/install/ipfs-desktop/#windows](https://)
 
 3. clone the repo and run !
