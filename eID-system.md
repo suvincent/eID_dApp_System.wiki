@@ -1,4 +1,4 @@
-This system is an information-based identity system. That is to say, you can't use any entity to perform some actions on some dApps, to do so, you have to make your dApp data-driven.  
+This system is an information-based identity system. That is to say, you can't use any entities to perform some actions on some dApps, to do so, you have to make your dApp data-driven.  
 Our dVoting is a perfect example. We do not restrict people to cast ballots, but our smart contract will check if he or she meets the requirements of certain campaign.  
 # Entity
 To satisfy the real society usage, we define two types of person, one for natural person and the other for legal person.  
