@@ -1,7 +1,25 @@
 # Vote 
+This wiki will contain the conept, what every role should do, and how to develop the web and solidity code. 
 
-## Vote process
-Every user (include voter and vote admin should have create eID account first)
+
+## Vote Concept
+the concept of this voting application can be illustrated by figure 1, and every user (include voter and vote admin should have create eID account first) can access the data on the blockchain, however the power to change the written data is rule by the smart-contract, And in the Eid system defines that one account can wirte the attribute to the receiver, only when the receiver agree then the data will be written successfully.
+
+Before the vote begin, Vote admin account should written the attribute to the voters' registry (usually the admin will be the country),and this attribute will be view as the ticket to access this vote.
+
+When the attrbute has already written, we can start to set the Vote detail, such as the vote time, candidates, voter requirement... etc.
+
+After we set the Vote and confirmed the setting , we cannot change the setting any more for protecting the fairness,  and then Voter can start voting!
+
+When Voter send their vote, the system will first check their identity by go to their account and check the attribute if there is correct attribute set by the vote admin, the smart contract will write the voter value into blockchain.
+> ![](https://i.imgur.com/FY1x2wS.png)
+> figure 1
+
+
+### Connect to eID
+In this application there are two part that make the connection to eID, they are write into registry and Validate (figure1) respectively.the content written into registry is the attribute set by vote admin, and Validate part is to check this written value so that the system can limit the people to vote. Connecting to the Eid has advantages, for application we do not need to memory user info, we can lower the cost the store voter data; for user their info will be kept by their account, they can reuse the account info so that they don't need to key their infomation  every time they want to user the EID services. 
+
+### hiding Vote Value
 
 ### Vote admin's job:
 1. Writing vote requirement into voter's registry
