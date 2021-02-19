@@ -12,7 +12,7 @@ There are two parts of applications. The first one is to make sure the news publ
 1. Owner first check the application
 2. Editor creates his/her news and sends to the Owner for approve
 3. No matter the Owner agree or not there must have a record on the blockchain
-![](https://ibb.co/cxDsLbR)
+
 ## Fake News development
 ### Smart Contract
 ### Web page
