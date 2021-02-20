@@ -6,7 +6,7 @@ Also, in order to have access for some legal people, we have to use some natural
 ## Single-Controlled Entity, Natural Person
 ## Multiple-Controlled Entity, Legal Person
 # Contract Whole View
-![https://imgur.com/a/wDMGtXf](https://imgur.com/a/wDMGtXf)
+[https://imgur.com/a/wDMGtXf](https://imgur.com/a/wDMGtXf)
 # Modularization
 It costs a lot to update a smart contract on chain, and also new types of data will keep emerging for further applications.  
 We set up a protocol to add in new types of data and new dApps.  
