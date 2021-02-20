@@ -98,24 +98,6 @@ node deploy
 refresh the pages then the contract will be updated
 ### Vote file structure - webpages
 in this part will introduce the structure of the vote website.
-* index.js
-the login page for the vote website, user need to insert their address and then router will use the address to route to your home page.
-
-* home.js
-the home page will act as the dash board of the vote website, it will show all the vote created by user,the link to their setting(admin.js),vote page(vote.js),status(status.js), and can create the new vote contract. 
-
-* admin.js
-setting page for the vote, and set the time, voter num, candidates, limitation for the voters...etc.
-
-* vote.js
-at the vote time we can go to this page , send you vote.
-
-* status.js
-status page will show the voters who has voted (show the address) and the vote result
-* routes.js
-the routing rule will be set here, it will let us know which kind of url will be routed to which pages
-![](https://i.imgur.com/6Sxw947.png)
-
 ```
 project
 │
@@ -143,3 +125,21 @@ project
 │   
 └───server.js
 ```
+* index.js
+the login page for the vote website, user need to insert their address and then router will use the address to route to your home page.
+
+* home.js
+the home page will act as the dash board of the vote website, it will show all the vote created by user,the link to their setting(admin.js),vote page(vote.js),status(status.js), and can create the new vote contract. 
+
+* admin.js
+setting page for the vote, and set the time, voter num, candidates, limitation for the voters...etc.
+
+* vote.js
+at the vote time we can go to this page , send you vote.
+
+* status.js
+status page will show the voters who has voted (show the address) and the vote result
+* routes.js
+the routing rule will be set here, it will let us know which kind of url will be routed to which pages
+![](https://i.imgur.com/6Sxw947.png)
+
