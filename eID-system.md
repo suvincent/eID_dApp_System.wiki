@@ -5,6 +5,8 @@ To satisfy the real society usage, we define two types of person, one for natura
 Also, in order to have access for some legal people, we have to use some natural people as a portal to control some legal people.  
 ## Single-Controlled Entity, Natural Person
 ## Multiple-Controlled Entity, Legal Person
+# Contract
+![](https://svgshare.com/s/UD_)
 # Modularization
 It costs a lot to update a smart contract on chain, and also new types of data will keep emerging for further applications.  
 We set up a protocol to add in new types of data and new dApps.  
