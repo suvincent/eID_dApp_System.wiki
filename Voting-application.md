@@ -14,6 +14,7 @@ After we set the Vote and confirmed the setting , we cannot change the setting a
 When voters send their vote, the system will first check their identity by going to their account and check the attribute if there is a correct attribute set by the vote admin, the smart contract will write the voter value into the blockchain.
 
 > ![](https://i.imgur.com/FY1x2wS.png)
+>
 > figure 1
 > ![](https://i.imgur.com/XZn6AQn.png)
 > figure 2
